@@ -1,0 +1,29 @@
+﻿@model QLNSCoKhi.ViewModels.AdminUsers.AdminEditRoleVm
+@{
+    ViewData["Title"] = "Gán role";
+}
+
+<h2>Gán role</h2>
+
+<div class="mb-2">
+    <b>User:</b> @Model.Email
+</div>
+
+<form asp-action="EditRole" method="post">
+    <input type="hidden" asp-for="UserId" />
+    <input type="hidden" asp-for="Email" />
+
+    <div class="mb-3">
+        <label class="form-label">Role</label>
+        <select asp-for="SelectedRole" class="form-select">
+            @foreach (var r in Model.AllRoles)
+            {
+                <option value="@r">@r</option>
+            }
+        </select>
+        <span asp-validation-for="SelectedRole" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Lưu</button>
+    <a class="btn btn-secondary" asp-action="Index">Quay lại</a>
+</form>

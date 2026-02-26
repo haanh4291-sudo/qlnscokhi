@@ -1,0 +1,57 @@
+﻿@model QLNSCoKhi.ViewModels.AdminUsers.AdminUserEditVm
+@{
+    ViewData["Title"] = "Sửa nhân viên";
+}
+
+<h2>Sửa thông tin nhân viên</h2>
+
+<div class="mb-3">
+    <b>Email:</b> @Model.Email
+</div>
+
+<form asp-action="Edit" method="post">
+    @Html.AntiForgeryToken()
+
+    <input type="hidden" asp-for="UserId" />
+    <input type="hidden" asp-for="Email" />
+
+    <div asp-validation-summary="All" class="text-danger mb-3"></div>
+
+    <div class="mb-3">
+        <label class="form-label">Họ tên</label>
+        <input asp-for="FullName" class="form-control" />
+        <span asp-validation-for="FullName" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Mã nhân viên</label>
+        <input asp-for="EmployeeCode" class="form-control" />
+        <span asp-validation-for="EmployeeCode" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Phòng ban</label>
+        <select asp-for="DepartmentId" class="form-select" asp-items="ViewBag.DepartmentId">
+            <option value="">-- Chọn phòng ban --</option>
+        </select>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Chức vụ</label>
+        <select asp-for="PositionId" class="form-select" asp-items="ViewBag.PositionId">
+            <option value="">-- Chọn chức vụ --</option>
+        </select>
+    </div>
+
+    <div class="form-check mb-3">
+        <input class="form-check-input" asp-for="IsActive" />
+        <label class="form-check-label">Đang hoạt động</label>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Lưu</button>
+    <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

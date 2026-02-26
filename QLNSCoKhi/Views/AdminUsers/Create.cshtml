@@ -1,0 +1,85 @@
+﻿@model QLNSCoKhi.ViewModels.AdminUsers.AdminUserCreateVm
+@{
+    ViewData["Title"] = "Tạo user";
+}
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="~/css/gothic-login.css" asp-append-version="true" />
+
+<main class="g-login-wrap" role="main" aria-labelledby="tao-user-title">
+    <section class="g-login-card" aria-labelledby="tao-user-title">
+        <header class="g-login-head">
+            <h1 id="tao-user-title">@ViewData["Title"]</h1>
+            <p>Tạo tài khoản người dùng mới trong hệ thống.</p>
+        </header>
+
+        <form asp-action="Create" method="post" class="g-login-form">
+            <div asp-validation-summary="All" class="text-danger"></div>
+
+            <div class="g-field">
+                <label>Email</label>
+                <input asp-for="Email" class="form-control" autocomplete="off" />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+
+            <div class="g-field">
+                <label>Password</label>
+                <input asp-for="Password" class="form-control" type="password" autocomplete="new-password" />
+                <span asp-validation-for="Password" class="text-danger"></span>
+            </div>
+
+            <div class="g-field">
+                <label>Role</label>
+                <select asp-for="SelectedRole" class="form-select" asp-items="ViewBag.Roles">
+                    <option value="">-- Chọn role --</option>
+                </select>
+                <span asp-validation-for="SelectedRole" class="text-danger"></span>
+            </div>
+
+            <div class="g-field">
+                <label>Họ tên</label>
+                <input asp-for="FullName" class="form-control" />
+                <span asp-validation-for="FullName" class="text-danger"></span>
+            </div>
+
+            <div class="g-field">
+                <label>Mã nhân viên (tùy chọn)</label>
+                <input asp-for="EmployeeCode" class="form-control" />
+                <span asp-validation-for="EmployeeCode" class="text-danger"></span>
+            </div>
+
+            <div class="g-field">
+                <label>Phòng ban</label>
+                <select asp-for="DepartmentId" class="form-select" asp-items="ViewBag.DepartmentId">
+                    <option value="">-- Chọn phòng ban --</option>
+                </select>
+            </div>
+
+            <div class="g-field">
+                <label>Chức vụ</label>
+                <select asp-for="PositionId" class="form-select" asp-items="ViewBag.PositionId">
+                    <option value="">-- Chọn chức vụ --</option>
+                </select>
+            </div>
+
+            <div class="g-remember">
+                <label class="form-label">
+                    <input class="form-check-input" asp-for="IsActive" />
+                    Đang hoạt động
+                </label>
+            </div>
+
+            <button type="submit" class="g-btn g-btn-primary">Tạo user</button>
+
+            <div class="g-links">
+                <a asp-action="Index">Quay lại danh sách user</a>
+            </div>
+        </form>
+    </section>
+</main>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script src="~/js/gothic-login.js" asp-append-version="true"></script>
+}

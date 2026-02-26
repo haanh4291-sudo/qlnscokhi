@@ -1,0 +1,48 @@
+﻿@model QLNSCoKhi.Models.Position
+@{
+    ViewData["Title"] = "Chi tiết chức vụ";
+    var employeeCount = (int?)(ViewBag.EmployeeCount) ?? 0;
+}
+
+<h2>Chi tiết chức vụ</h2>
+
+<div class="card">
+    <div class="card-body">
+        <dl class="row mb-0">
+            <dt class="col-sm-3">Tên</dt>
+            <dd class="col-sm-9">@Model.Name</dd>
+
+            <dt class="col-sm-3">Mô tả</dt>
+            <dd class="col-sm-9">@(!string.IsNullOrWhiteSpace(Model.Description) ? Model.Description : "-")</dd>
+
+            <dt class="col-sm-3">Trạng thái</dt>
+            <dd class="col-sm-9">
+                @if (Model.IsActive)
+                {
+                    <span class="badge bg-success">Đang dùng</span>
+                }
+                else
+                {
+                    <span class="badge bg-secondary">Ngừng</span>
+                }
+            </dd>
+
+            <dt class="col-sm-3">Ngày tạo</dt>
+            <dd class="col-sm-9">@Model.CreatedAt.ToLocalTime().ToString("dd/MM/yyyy HH:mm")</dd>
+
+            <dt class="col-sm-3">Số nhân viên đang dùng</dt>
+            <dd class="col-sm-9">@employeeCount</dd>
+        </dl>
+    </div>
+</div>
+
+<div class="mt-3">
+    <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+
+    @* Chỉ HR mới được sửa/xóa *@
+    @if (User.IsInRole("HR"))
+    {
+        <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Sửa</a>
+        <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger">Xóa</a>
+    }
+</div>

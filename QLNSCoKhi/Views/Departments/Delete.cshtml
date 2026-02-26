@@ -1,0 +1,53 @@
+﻿@model QLNSCoKhi.Models.Department
+@{
+    ViewData["Title"] = "Ngừng phòng ban";
+    var count = (int?)(ViewBag.EmployeeCount) ?? 0;
+}
+
+<h2>Ngừng phòng ban</h2>
+
+@if (count > 0)
+{
+    <div class="alert alert-warning">
+        Phòng ban này đang có <b>@count</b> nhân viên. Bạn cần chuyển nhân viên sang phòng ban khác trước khi ngừng.
+    </div>
+}
+
+<div class="col-md-8">
+    <div class="card">
+        <div class="card-body">
+            <dl class="row mb-0">
+                <dt class="col-sm-3">Tên</dt>
+                <dd class="col-sm-9">@Model.Name</dd>
+
+                <dt class="col-sm-3">Mô tả</dt>
+                <dd class="col-sm-9">@Model.Description</dd>
+
+                <dt class="col-sm-3">Trạng thái hiện tại</dt>
+                <dd class="col-sm-9">
+                    @if (Model.IsActive)
+                    {
+                        <span class="badge bg-success">Đang dùng</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-secondary">Ngừng</span>
+                    }
+                </dd>
+            </dl>
+        </div>
+    </div>
+
+    <form asp-action="Delete" method="post" class="mt-3">
+        @Html.AntiForgeryToken()
+        <input type="hidden" asp-for="Id" />
+
+        <button type="submit"
+                class="btn btn-danger"
+                @(count > 0 ? "disabled" : "")>
+            Xác nhận ngừng
+        </button>
+
+        <a asp-action="Index" class="btn btn-secondary ms-2">Hủy</a>
+    </form>
+</div>

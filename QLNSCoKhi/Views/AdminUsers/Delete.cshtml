@@ -1,0 +1,24 @@
+﻿@{
+    ViewData["Title"] = "Xóa nhân viên";
+}
+
+<h2>Xóa nhân viên</h2>
+
+<div class="alert alert-danger">
+    <b>Cảnh báo:</b> Xóa sẽ mất tài khoản đăng nhập và thông tin nhân viên. Không thể hoàn tác.
+</div>
+
+<table class="table table-bordered">
+    <tr><th>Email</th><td>@ViewBag.Email</td></tr>
+    <tr><th>Họ tên</th><td>@ViewBag.FullName</td></tr>
+    <tr><th>Role</th><td>@ViewBag.RoleText</td></tr>
+    <tr><th>Phòng ban</th><td>@ViewBag.Department</td></tr>
+    <tr><th>Chức vụ</th><td>@ViewBag.Position</td></tr>
+</table>
+
+<form asp-action="DeleteConfirmed" method="post">
+    @Html.AntiForgeryToken()
+    <input type="hidden" name="userId" value="@ViewBag.UserId" />
+    <button type="submit" class="btn btn-danger">Xác nhận XÓA</button>
+    <a class="btn btn-secondary" asp-action="Index">Hủy</a>
+</form>

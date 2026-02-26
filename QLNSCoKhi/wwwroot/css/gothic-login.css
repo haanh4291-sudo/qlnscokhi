@@ -1,0 +1,103 @@
+﻿:root {
+    --g-bg: #0f0f12;
+    --g-text: #eee7dc;
+    --g-muted: #bfb6a8;
+    --g-accent: #c9a15b;
+    --g-line: rgba(255, 255, 255, 0.08);
+}
+
+.g-login-wrap {
+    min-height: calc(100vh - 140px);
+    display: grid;
+    place-items: center;
+    padding: 2rem 1rem;
+    background: radial-gradient(ellipse at center, rgba(255,255,255,.03) 0%, rgba(0,0,0,.65) 60%), var(--g-bg);
+}
+
+.g-login-card {
+    width: 100%;
+    max-width: 520px;
+    border: 1px solid var(--g-line);
+    border-radius: 14px;
+    padding: 1.5rem;
+    background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(0,0,0,.18));
+    box-shadow: 0 12px 32px rgba(0,0,0,.5);
+    color: var(--g-text);
+    font-family: "Cormorant Garamond", Georgia, serif;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: .35s ease;
+}
+
+    .g-login-card.is-ready {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+.g-login-head h1 {
+    margin: 0;
+    font-family: "Cinzel", serif;
+    color: #f5efe6;
+}
+
+.g-login-head p {
+    margin: .25rem 0 1rem;
+    color: var(--g-accent);
+}
+
+.g-field {
+    margin-bottom: 1rem;
+}
+
+    .g-field label {
+        display: block;
+        margin-bottom: .35rem;
+        color: var(--g-muted);
+    }
+
+    .g-field .form-control {
+        background: rgba(0,0,0,.35);
+        border: 1px solid var(--g-line);
+        color: var(--g-text);
+    }
+
+        .g-field .form-control:focus {
+            border-color: rgba(201,161,91,.45);
+            box-shadow: 0 0 0 .2rem rgba(201,161,91,.15);
+            background: rgba(0,0,0,.45);
+            color: #fff;
+        }
+
+.g-remember {
+    margin-bottom: 1rem;
+    color: var(--g-muted);
+}
+
+.g-btn {
+    width: 100%;
+    border: 1px solid rgba(201,161,91,.35);
+    border-radius: 8px;
+    padding: .65rem 1rem;
+    font-weight: 600;
+    transition: .15s ease;
+}
+
+.g-btn-primary {
+    color: #fff;
+    background: linear-gradient(180deg, rgba(201,161,91,.35), rgba(201,161,91,.12));
+}
+
+.g-btn:hover {
+    transform: translateY(-2px);
+}
+
+.g-links {
+    margin-top: 1rem;
+    display: grid;
+    gap: .35rem;
+}
+
+    .g-links a {
+        color: var(--g-accent);
+        text-decoration: none;
+    }

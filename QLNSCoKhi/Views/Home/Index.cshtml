@@ -1,0 +1,80 @@
+﻿@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<div class="metal-panel text-center p-4 p-lg-5 mb-4">
+
+    <h1 class="display-5 fw-bold mb-4 text-uppercase"
+        style="color: var(--accent); text-shadow: 0 3px 15px rgba(201,161,91,0.3);">
+        HỆ THỐNG QUẢN LÝ NHÂN SỰ CƠ KHÍ
+    </h1>
+
+    <div class="my-4">
+        <img src="~/images/CoKhi.jpg"
+             alt="Công Ty Cơ Khí YTuong"
+             class="img-fluid rounded-3 shadow-lg border-0"
+             style="max-height: 450px; width: auto; object-fit: cover;" />
+    </div>
+
+    <h2 class="mt-4 mb-3" style="font-family: 'Be Vietnam Pro', sans-serif; font-weight: 700; color: var(--text);">
+        Công Ty Cơ Khí YTuong
+    </h2>
+
+    <p class="text-muted fs-5" style="font-family: 'Be Vietnam Pro', sans-serif;">
+        Giải pháp quản trị nhân lực hiệu quả, chuyên nghiệp.
+    </p>
+</div>
+
+<div class="metal-panel">
+    <h3 class="mb-4" style="color: var(--accent); border-bottom: 1px solid var(--line); padding-bottom: 10px;">
+        <i class="bi bi-terminal me-2"></i>Demo Ajax + Web API (JWT) + RBAC
+    </h3>
+
+    <div style="max-width: 520px;">
+        <div class="mb-3">
+            <label class="form-label text-muted">Tài khoản (email/username)</label>
+            <input id="apiUser" class="form-control" value="minhgiaha@gmail.com" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label text-muted">Mật khẩu</label>
+            <input id="apiPass" class="form-control" type="password" value="admin12345" />
+        </div>
+
+        <div class="d-flex gap-2 flex-wrap my-4">
+            <button type="button" class="btn btn-primary btn-metal" onclick="apiLogin()">
+                <i class="bi bi-key me-1"></i> Login API
+            </button>
+            <button type="button" class="btn btn-success border-0" style="background-color: #198754;" onclick="apiMe()">
+                <i class="bi bi-person-badge me-1"></i> Gọi /me
+            </button>
+            <button type="button" class="btn btn-secondary border-0" style="background-color: #444;" onclick="apiLogout()">
+                <i class="bi bi-trash me-1"></i> Xóa token
+            </button>
+        </div>
+
+        <div class="d-flex gap-2 flex-wrap mb-4">
+            <button type="button" class="btn btn-warning" onclick="apiAdminTest()">Test Admin</button>
+            <button type="button" class="btn btn-outline-primary" onclick="apiHrTest()">Test HR</button>
+            <button type="button" class="btn btn-outline-primary" onclick="apiCbTest()">Test CB</button>
+            <button type="button" class="btn btn-outline-primary" onclick="apiQdTest()">Test QD</button>
+            <button type="button" class="btn btn-outline-primary" onclick="apiNvTest()">Test NV</button>
+        </div>
+
+        <div class="p-3 mb-4 rounded" style="background: rgba(0,0,0,0.25); border: 1px dashed var(--line);">
+            <small class="text-muted d-block" style="line-height: 1.6;">
+                <strong class="text-light"><i class="bi bi-info-circle me-1"></i> Gợi ý chụp báo cáo:</strong><br />
+                <span class="ms-3">- Không token → bấm Test Admin sẽ ra 401</span><br />
+                <span class="ms-3">- Token Admin → Test Admin = 200, Test HR/CB/QD/NV = 403 (nếu admin không có role)</span><br />
+                <span class="ms-3">- Token đúng role → endpoint role đó = 200</span>
+            </small>
+        </div>
+
+        <label class="form-label text-muted mb-1">Kết quả trả về (Response):</label>
+        <pre id="apiResult" class="p-3 rounded text-light" style="background: #0a0a0d; border: 1px solid #333; white-space:pre-wrap; font-family: monospace; min-height: 80px;"></pre>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/api-demo.js"></script>
+}

@@ -1,0 +1,66 @@
+﻿@{
+    ViewData["Title"] = "Phòng ban";
+}
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="~/css/gothic-departments.css" asp-append-version="true" />
+
+<section class="g-dept-shell">
+    <div class="g-dept-head">
+        <h2>Danh sách phòng ban</h2>
+
+        @if (User.IsInRole("HR"))
+        {
+            <button id="btnCreateDept" class="g-btn g-btn-primary" type="button">+ Thêm phòng ban</button>
+        }
+    </div>
+
+    <div id="toastBox"></div>
+
+    <div class="g-table-wrap">
+        <table class="table table-bordered table-striped align-middle g-table">
+            <thead>
+                <tr>
+                    <th style="width:120px;">Mã</th>
+                    <th>Tên phòng ban</th>
+                    <th>Mô tả</th>
+                    <th>Trạng thái</th>
+                    <th>Ngày tạo</th>
+                    <th style="width:320px;"></th>
+                </tr>
+            </thead>
+            <tbody id="deptTbody">
+                <!-- JS render -->
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<!-- Modal -->
+<div class="modal fade" id="deptModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="deptModalTitle"></h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" id="deptModalBody"></div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        window.__isHR = @User.IsInRole("HR").ToString().ToLower();
+    </script>
+
+    <!-- BẮT BUỘC: jQuery + bootstrap.bundle trước JS 1page -->
+    <script src="~/lib/jquery/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="~/js/departments-1page.js" asp-append-version="true"></script>
+
+    <!-- nếu file này chỉ làm hiệu ứng UI thì giữ -->
+    <script src="~/js/gothic-departments.js" asp-append-version="true"></script>
+}

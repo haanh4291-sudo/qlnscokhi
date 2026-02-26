@@ -1,0 +1,95 @@
+﻿@{
+    ViewData["Title"] = "Nhân viên";
+}
+
+<section class="g-user-shell">
+    <div class="g-user-head">
+        <h2>Danh sách nhân viên</h2>
+
+        @if (User.IsInRole("HR"))
+        {
+            <button id="btnCreateEmp" type="button" class="g-btn g-btn-primary">+ Thêm nhân viên</button>
+        }
+    </div>
+
+    <div id="toastBox"></div>
+
+    @Html.AntiForgeryToken()
+
+    <div class="card mb-3" style="background: rgba(0,0,0,.2); border: 1px solid rgba(255,255,255,.08);">
+        <div class="card-body">
+            <div class="row g-2 align-items-end">
+                <div class="col-md-4">
+                    <label class="form-label">Tìm kiếm</label>
+                    <input id="q" class="form-control" placeholder="Họ tên / Mã NV / SĐT / Email" />
+                </div>
+
+                <div class="col-md-3">
+                    <label class="form-label">Phòng ban</label>
+                    <select id="deptId" class="form-select">
+                        <option value="">-- Tất cả --</option>
+                    </select>
+                </div>
+
+                <div class="col-md-3">
+                    <label class="form-label">Chức vụ</label>
+                    <select id="posId" class="form-select">
+                        <option value="">-- Tất cả --</option>
+                    </select>
+                </div>
+
+                <div class="col-md-2">
+                    <label class="form-label">Trạng thái</label>
+                    <select id="active" class="form-select">
+                        <option value="">-- Tất cả --</option>
+                        <option value="true" selected>Đang hoạt động</option>
+                        <option value="false">Ngừng</option>
+                    </select>
+                </div>
+
+                <div class="col-12 d-flex gap-2">
+                    <button id="btnSearch" class="btn btn-primary" type="button">Lọc</button>
+                    <button id="btnReset" class="btn btn-outline-secondary" type="button">Reset</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="g-table-wrap">
+        <table class="table table-bordered table-striped align-middle g-table">
+            <thead>
+                <tr>
+                    <th>Họ tên</th>
+                    <th>Mã NV</th>
+                    <th>SĐT</th>
+                    <th>Email</th>
+                    <th>Phòng ban</th>
+                    <th>Chức vụ</th>
+                    <th>Trạng thái</th>
+                    <th style="width: 360px;"></th>
+                </tr>
+            </thead>
+            <tbody id="empTbody"></tbody>
+        </table>
+    </div>
+</section>
+
+<!-- Modal -->
+<div class="modal fade" id="hrModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content" id="hrModalContent">
+            <div class="modal-header">
+                <h5 class="modal-title" id="hrModalTitle"></h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" id="hrModalBody"></div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        window.__isHR = @User.IsInRole("HR").ToString().ToLower();
+    </script>
+    <script src="~/js/employees-hr-1page.js" asp-append-version="true"></script>
+}

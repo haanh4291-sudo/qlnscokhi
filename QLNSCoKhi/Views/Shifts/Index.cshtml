@@ -1,0 +1,49 @@
+﻿@{
+    ViewData["Title"] = "Ca làm";
+}
+
+<h2>Ca làm</h2>
+
+<div id="toastBox"></div>
+
+@if (User.IsInRole("HR"))
+{
+    <p>
+        <button id="btnCreateShift" class="btn btn-primary" type="button">+ Thêm ca làm</button>
+    </p>
+}
+
+<table class="table table-bordered table-striped align-middle">
+    <thead>
+        <tr>
+            <th>Mã</th>
+            <th>Tên ca</th>
+            <th>Bắt đầu</th>
+            <th>Kết thúc</th>
+            <th>Trạng thái</th>
+            <th style="width:360px;"></th>
+        </tr>
+    </thead>
+    <tbody id="shiftTbody">
+        <!-- JS render -->
+    </tbody>
+</table>
+
+<div class="modal fade" id="shiftModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="shiftModalTitle"></h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" id="shiftModalBody"></div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        window.__isHR = @User.IsInRole("HR").ToString().ToLower();
+    </script>
+    <script src="~/js/shifts-1page.js" asp-append-version="true"></script>
+}

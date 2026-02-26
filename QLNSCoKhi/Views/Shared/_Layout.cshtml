@@ -1,0 +1,227 @@
+﻿@using Microsoft.AspNetCore.Identity
+@{
+    var title = ViewData["Title"] as string;
+    var isAuth = User?.Identity?.IsAuthenticated == true;
+
+    string ctrl = (ViewContext.RouteData.Values["controller"]?.ToString() ?? "");
+    string act = (ViewContext.RouteData.Values["action"]?.ToString() ?? "");
+
+    string ActiveCtrl(string c) => string.Equals(ctrl, c, StringComparison.OrdinalIgnoreCase) ? " active" : "";
+    string ActiveHome() => string.Equals(ctrl, "Home", StringComparison.OrdinalIgnoreCase)
+                           && string.Equals(act, "Index", StringComparison.OrdinalIgnoreCase) ? " active" : "";
+
+    var canViewOrg = isAuth;
+    var canViewHr = isAuth && (User.IsInRole("Admin") || User.IsInRole("HR") || User.IsInRole("CB") || User.IsInRole("QD"));
+    var canViewAdmin = isAuth && User.IsInRole("Admin");
+
+    var isHomeOpen = string.Equals(ctrl, "Home", StringComparison.OrdinalIgnoreCase);
+    var isOrgOpen = string.Equals(ctrl, "Departments", StringComparison.OrdinalIgnoreCase)
+                    || string.Equals(ctrl, "Positions", StringComparison.OrdinalIgnoreCase);
+    var isHrOpen = string.Equals(ctrl, "Employees", StringComparison.OrdinalIgnoreCase)
+                   || string.Equals(ctrl, "Shifts", StringComparison.OrdinalIgnoreCase);
+    var isAdminOpen = string.Equals(ctrl, "AdminUsers", StringComparison.OrdinalIgnoreCase);
+}
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@(string.IsNullOrWhiteSpace(title) ? "QLNSCoKhi" : $"{title} - QLNSCoKhi")</title>
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Cinzel:wght@400;700&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/QLNSCoKhi.styles.css" asp-append-version="true" />
+
+    @await RenderSectionAsync("Styles", required: false)
+</head>
+
+<body class="goth-shell">
+    <div class="wrapper">
+        <nav class="sidebar d-none d-md-block" aria-label="Sidebar">
+            <div class="sidebar-brand d-flex align-items-center justify-content-center"
+                 style="cursor: pointer; user-select: none;"
+                 onclick="document.getElementById('btnSidebarToggle').click();"
+                 title="Nhấn để thu gọn/mở rộng menu">
+                <i class="bi bi-gear-wide-connected me-2"></i><span class="brand-text">QLNSCoKhi</span>
+            </div>
+
+            <div class="nav flex-column">
+                <button class="nav-link nav-link-toggle d-flex align-items-center justify-content-between @(isHomeOpen ? "" : "collapsed")"
+                        type="button" data-bs-toggle="collapse" data-bs-target="#menuDesktopHome"
+                        aria-expanded="@(isHomeOpen.ToString().ToLower())" aria-controls="menuDesktopHome">
+                    <span><i class="bi bi-grid me-2"></i><span class="link-text">TỔNG QUAN</span></span>
+                    <i class="bi bi-chevron-down toggle-icon"></i>
+                </button>
+                <div class="collapse nav-submenu @(isHomeOpen ? "show" : "")" id="menuDesktopHome">
+                    <a class="nav-link@(ActiveHome())" asp-controller="Home" asp-action="Index" title="Trang chủ">
+                        <i class="bi bi-house-door me-2"></i><span class="link-text">Trang chủ</span>
+                    </a>
+                </div>
+
+                @if (canViewOrg)
+                {
+                    <button class="nav-link nav-link-toggle d-flex align-items-center justify-content-between mt-2 @(isOrgOpen ? "" : "collapsed")"
+                            type="button" data-bs-toggle="collapse" data-bs-target="#menuDesktopOrg"
+                            aria-expanded="@(isOrgOpen.ToString().ToLower())" aria-controls="menuDesktopOrg">
+                        <span><i class="bi bi-diagram-3 me-2"></i><span class="link-text">TỔ CHỨC</span></span>
+                        <i class="bi bi-chevron-down toggle-icon"></i>
+                    </button>
+                    <div class="collapse nav-submenu @(isOrgOpen ? "show" : "")" id="menuDesktopOrg">
+                        <a class="nav-link@(ActiveCtrl("Departments"))" asp-controller="Departments" asp-action="Index" title="Phòng ban">
+                            <i class="bi bi-building me-2"></i><span class="link-text">Phòng ban</span>
+                        </a>
+                        <a class="nav-link@(ActiveCtrl("Positions"))" asp-controller="Positions" asp-action="Index" title="Chức vụ">
+                            <i class="bi bi-briefcase me-2"></i><span class="link-text">Chức vụ</span>
+                        </a>
+                    </div>
+                }
+
+                @if (canViewHr)
+                {
+                    <button class="nav-link nav-link-toggle d-flex align-items-center justify-content-between mt-2 @(isHrOpen ? "" : "collapsed")"
+                            type="button" data-bs-toggle="collapse" data-bs-target="#menuDesktopHr"
+                            aria-expanded="@(isHrOpen.ToString().ToLower())" aria-controls="menuDesktopHr">
+                        <span><i class="bi bi-people me-2"></i><span class="link-text">NHÂN SỰ</span></span>
+                        <i class="bi bi-chevron-down toggle-icon"></i>
+                    </button>
+                    <div class="collapse nav-submenu @(isHrOpen ? "show" : "")" id="menuDesktopHr">
+                        <a class="nav-link@(ActiveCtrl("Employees"))" asp-controller="Employees" asp-action="Index" title="Nhân viên">
+                            <i class="bi bi-person-badge me-2"></i><span class="link-text">Nhân viên</span>
+                        </a>
+                        <a class="nav-link@(ActiveCtrl("Shifts"))" asp-controller="Shifts" asp-action="Index" title="Ca làm">
+                            <i class="bi bi-clock-history me-2"></i><span class="link-text">Ca làm</span>
+                        </a>
+                    </div>
+                }
+
+                @if (canViewAdmin)
+                {
+                    <button class="nav-link nav-link-toggle d-flex align-items-center justify-content-between mt-2 @(isAdminOpen ? "" : "collapsed")"
+                            type="button" data-bs-toggle="collapse" data-bs-target="#menuDesktopAdmin"
+                            aria-expanded="@(isAdminOpen.ToString().ToLower())" aria-controls="menuDesktopAdmin">
+                        <span><i class="bi bi-shield-lock me-2"></i><span class="link-text">QUẢN TRỊ</span></span>
+                        <i class="bi bi-chevron-down toggle-icon"></i>
+                    </button>
+                    <div class="collapse nav-submenu @(isAdminOpen ? "show" : "")" id="menuDesktopAdmin">
+                        <a class="nav-link@(ActiveCtrl("AdminUsers"))" asp-controller="AdminUsers" asp-action="Index" title="Quản lý User">
+                            <i class="bi bi-person-gear me-2"></i><span class="link-text">Quản lý User</span>
+                        </a>
+                    </div>
+                }
+            </div>
+        </nav>
+
+        <div class="flex-grow-1 d-flex flex-column" style="min-width:0;">
+            <nav class="topbar d-flex align-items-center justify-content-between">
+                <div class="d-flex align-items-center gap-3">
+                    <button id="btnSidebarToggle" class="d-none" type="button"></button>
+
+                    <button class="btn btn-link text-white d-md-none p-0"
+                            type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebarOffcanvas"
+                            aria-controls="sidebarOffcanvas" aria-label="Mở menu">
+                        <i class="bi bi-list fs-2"></i>
+                    </button>
+
+                    <div class="text-white fw-bold d-none d-md-block" style="color: #f3eadc !important;">HỆ THỐNG QUẢN LÝ NHÂN SỰ CƠ KHÍ</div>
+                </div>
+
+                <partial name="_LoginPartial" />
+            </nav>
+
+            <main role="main" class="flex-grow-1 p-3 p-md-4 overflow-auto">
+                <div class="container-fluid">
+                    
+                    
+                        @RenderBody()
+                   
+                </div>
+            </main>
+
+            <footer class="border-top py-3 text-center small" style="color: #d4af37; text-shadow: 0px 0px 8px rgba(212, 175, 55, 0.6); font-weight: 500; letter-spacing: 0.5px;">
+                &copy; @DateTime.Now.Year QLNSCoKhi - Hệ thống quản lý nhân sự nhà máy cơ khí
+            </footer>
+        </div>
+    </div>
+
+    <div class="offcanvas offcanvas-start bg-dark" tabindex="-1" id="sidebarOffcanvas" aria-labelledby="sidebarOffcanvasLabel">
+        <div class="offcanvas-header border-bottom border-secondary">
+            <h5 class="offcanvas-title text-white" id="sidebarOffcanvasLabel">QLNSCoKhi</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Đóng"></button>
+        </div>
+
+        <div class="offcanvas-body p-0">
+            <div class="nav flex-column p-2">
+                <button class="nav-link nav-link-toggle d-flex align-items-center justify-content-between @(isHomeOpen ? "" : "collapsed")"
+                        type="button" data-bs-toggle="collapse" data-bs-target="#menuMobileHome"
+                        aria-expanded="@(isHomeOpen.ToString().ToLower())" aria-controls="menuMobileHome">
+                    <span><i class="bi bi-grid me-2"></i>TỔNG QUAN</span><i class="bi bi-chevron-down toggle-icon"></i>
+                </button>
+                <div class="collapse nav-submenu @(isHomeOpen ? "show" : "")" id="menuMobileHome">
+                    <a class="nav-link@(ActiveHome())" asp-controller="Home" asp-action="Index" data-bs-dismiss="offcanvas">
+                        <i class="bi bi-house-door me-2"></i>Trang chủ
+                    </a>
+                </div>
+
+                @if (canViewOrg)
+                {
+                    <button class="nav-link nav-link-toggle d-flex align-items-center justify-content-between mt-2 @(isOrgOpen ? "" : "collapsed")"
+                            type="button" data-bs-toggle="collapse" data-bs-target="#menuMobileOrg"
+                            aria-expanded="@(isOrgOpen.ToString().ToLower())" aria-controls="menuMobileOrg">
+                        <span><i class="bi bi-diagram-3 me-2"></i>TỔ CHỨC</span><i class="bi bi-chevron-down toggle-icon"></i>
+                    </button>
+                    <div class="collapse nav-submenu @(isOrgOpen ? "show" : "")" id="menuMobileOrg">
+                        <a class="nav-link@(ActiveCtrl("Departments"))" asp-controller="Departments" asp-action="Index" data-bs-dismiss="offcanvas">
+                            <i class="bi bi-building me-2"></i>Phòng ban
+                        </a>
+                        <a class="nav-link@(ActiveCtrl("Positions"))" asp-controller="Positions" asp-action="Index" data-bs-dismiss="offcanvas">
+                            <i class="bi bi-briefcase me-2"></i>Chức vụ
+                        </a>
+                    </div>
+                }
+
+                @if (canViewHr)
+                {
+                    <button class="nav-link nav-link-toggle d-flex align-items-center justify-content-between mt-2 @(isHrOpen ? "" : "collapsed")"
+                            type="button" data-bs-toggle="collapse" data-bs-target="#menuMobileHr"
+                            aria-expanded="@(isHrOpen.ToString().ToLower())" aria-controls="menuMobileHr">
+                        <span><i class="bi bi-people me-2"></i>NHÂN SỰ</span><i class="bi bi-chevron-down toggle-icon"></i>
+                    </button>
+                    <div class="collapse nav-submenu @(isHrOpen ? "show" : "")" id="menuMobileHr">
+                        <a class="nav-link@(ActiveCtrl("Employees"))" asp-controller="Employees" asp-action="Index" data-bs-dismiss="offcanvas">
+                            <i class="bi bi-person-badge me-2"></i>Nhân viên
+                        </a>
+                        <a class="nav-link@(ActiveCtrl("Shifts"))" asp-controller="Shifts" asp-action="Index" data-bs-dismiss="offcanvas">
+                            <i class="bi bi-clock-history me-2"></i>Ca làm
+                        </a>
+                    </div>
+                }
+
+                @if (canViewAdmin)
+                {
+                    <button class="nav-link nav-link-toggle d-flex align-items-center justify-content-between mt-2 @(isAdminOpen ? "" : "collapsed")"
+                            type="button" data-bs-toggle="collapse" data-bs-target="#menuMobileAdmin"
+                            aria-expanded="@(isAdminOpen.ToString().ToLower())" aria-controls="menuMobileAdmin">
+                        <span><i class="bi bi-shield-lock me-2"></i>QUẢN TRỊ</span><i class="bi bi-chevron-down toggle-icon"></i>
+                    </button>
+                    <div class="collapse nav-submenu @(isAdminOpen ? "show" : "")" id="menuMobileAdmin">
+                        <a class="nav-link@(ActiveCtrl("AdminUsers"))" asp-controller="AdminUsers" asp-action="Index" data-bs-dismiss="offcanvas">
+                            <i class="bi bi-person-gear me-2"></i>Quản lý User
+                        </a>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

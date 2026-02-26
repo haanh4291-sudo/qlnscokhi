@@ -1,0 +1,133 @@
+﻿@page
+@model LoginModel
+
+@{
+    ViewData["Title"] = "Đăng nhập";
+    ViewData["HidePageTitle"] = true;
+}
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="~/css/gothic-login.css" asp-append-version="true" />
+
+<style>
+    /* 1. Gán thẳng ảnh nền vào thẻ body để nó co giãn kín toàn bộ màn hình */
+    body.goth-shell {
+        background-image: url('/images/CoKhi.jpg') !important;
+        background-size: cover !important;
+        background-position: center center !important;
+        background-attachment: fixed !important;
+        background-repeat: no-repeat !important;
+        background-color: #1a1a1a !important; /* Dự phòng nếu ảnh load chậm */
+    }
+
+    /* 2. Làm trong suốt lớp layout ngoài để thấy ảnh */
+    .wrapper,
+    .flex-grow-1,
+    main[role="main"],
+    .container-fluid,
+    .metal-panel {
+        background-color: transparent !important;
+        background-image: none !important;
+        box-shadow: none !important;
+        border: none !important;
+    }
+
+    /* 3. Thêm lớp phủ tối + card rõ nét để không bị "vô hình" */
+    .g-login-wrap {
+        background: radial-gradient(ellipse at center, rgba(0,0,0,.35) 0%, rgba(0,0,0,.72) 72%) !important;
+    }
+
+    .g-login-card {
+        background: linear-gradient(180deg, rgba(10,14,20,.82), rgba(6,9,14,.88)) !important;
+        border: 1px solid rgba(201,161,91,.28) !important;
+        box-shadow: 0 16px 38px rgba(0,0,0,.62) !important;
+        backdrop-filter: blur(2px);
+    }
+
+    .g-login-head p,
+    .g-field label,
+    .g-remember {
+        color: #e8edf5 !important;
+    }
+</style>
+
+<main class="g-login-wrap" role="main" aria-labelledby="dang-nhap-title">
+    <section class="g-login-card" aria-labelledby="dang-nhap-title">
+        <header class="g-login-head">
+            <h1 id="dang-nhap-title" style="font-family: 'Be Vietnam Pro', sans-serif;">@ViewData["Title"]</h1>
+            <p>Vui lòng đăng nhập tài khoản của bạn.</p>
+        </header>
+
+        <form id="account" method="post" class="g-login-form">
+            <div asp-validation-summary="ModelOnly" class="text-danger" role="alert"></div>
+
+            <div class="g-field">
+                <label asp-for="Input.Email">Email</label>
+                <input asp-for="Input.Email"
+                       class="form-control"
+                       autocomplete="username"
+                       aria-required="true"
+                       placeholder="nhapemail@congty.com" />
+                <span asp-validation-for="Input.Email" class="text-danger"></span>
+            </div>
+
+            <div class="g-field">
+                <label asp-for="Input.Password">Mật khẩu</label>
+                <input asp-for="Input.Password"
+                       class="form-control"
+                       autocomplete="current-password"
+                       aria-required="true"
+                       placeholder="Nhập mật khẩu" />
+                <span asp-validation-for="Input.Password" class="text-danger"></span>
+            </div>
+
+            <div class="g-remember">
+                <label asp-for="Input.RememberMe" class="form-label">
+                    <input class="form-check-input" asp-for="Input.RememberMe" />
+                    Ghi nhớ đăng nhập
+                </label>
+            </div>
+
+            <button id="login-submit" type="submit" class="g-btn g-btn-primary">Đăng nhập</button>
+        </form>
+
+        <section class="g-login-extra">
+            @{
+                if ((Model.ExternalLogins?.Count ?? 0) == 0)
+                {
+                    <p class="text-muted mt-3" style="font-size: 0.9em; text-align: center;">
+                        Chức năng tạo tài khoản không được hệ thống hỗ trợ.
+                        Vui lòng liên hệ quản trị viên hệ thống nếu bạn quên mật khẩu hoặc chưa có tài khoản.
+                    </p>
+                }
+                else
+                {
+                    <form id="external-account"
+                          asp-page="./ExternalLogin"
+                          asp-route-returnUrl="@Model.ReturnUrl"
+                          method="post"
+                          class="form-horizontal mt-3">
+                        <div class="g-external-actions">
+                            @foreach (var provider in Model.ExternalLogins!)
+                            {
+                                <button type="submit"
+                                        class="g-btn g-btn-primary"
+                                        name="provider"
+                                        value="@provider.Name"
+                                        title="Đăng nhập bằng tài khoản @provider.DisplayName">
+                                    @provider.DisplayName
+                                </button>
+                            }
+                        </div>
+                    </form>
+                }
+            }
+        </section>
+    </section>
+</main>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script src="~/js/gothic-login.js" asp-append-version="true"></script>
+}

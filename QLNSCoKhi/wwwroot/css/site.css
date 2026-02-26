@@ -1,0 +1,695 @@
+/* ===== INDUSTRIAL GOTHIC – QLNSCoKhi (Feb 2026) - DARK GUNMETAL EDITION (ĐEN XÁM BẠC) ===== */
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Cinzel:wght@400;700&family=Cormorant+Garamond:wght@300;400;600&display=swap');
+
+:root {
+    /* ===== BASE THEME (DARK SILVER / GUNMETAL) ===== */
+    --bg: #0b0c0f; /* Nền đen tuyền pha chút xám lạnh */
+    --steel: #1a1c23; /* Xám bạc tối (Gunmetal) */
+    --paper: #13151a; /* Khung nền tối */
+    --muted: #8b95a5; /* Chữ mờ ánh bạc */
+    --text: #e2e8f0; /* Chữ xám trắng pha lê */
+    --accent: #c9a15b; /* Vàng đồng Gothic (Giữ nguyên làm điểm nhấn quyền lực) */
+    --accent2: #e67e22; /* Copper */
+
+    --line: #2d323b; /* Viền xám kim loại */
+    --line-soft: rgba(255, 255, 255, 0.05); /* Viền sáng mờ */
+    /* Gradient giả lập bề mặt xám súng/kim loại xước tối màu */
+    --card-bg: linear-gradient(135deg, #16181d 0%, #111317 50%, #1a1c23 100%);
+    --radius: 12px;
+    /* ===== FONTS ===== */
+    --font-ui: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    --font-serif: "Cormorant Garamond", Georgia, serif;
+    --font-head: "Cinzel", "Be Vietnam Pro", serif;
+}
+
+html {
+    font-size: 15px;
+    min-height: 100%;
+    position: relative;
+    overflow-y: scroll;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+html, body {
+    min-height: 100%;
+}
+
+    /* ==================== BODY – DARK METAL BACKGROUND ==================== */
+    body.goth-shell {
+        background: radial-gradient(ellipse at top, #1a1c23 0%, var(--bg) 80%);
+        color: var(--text);
+        font-family: var(--font-ui);
+        line-height: 1.6;
+        display: flex;
+        flex-direction: column;
+        margin: 0;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        text-rendering: geometricPrecision;
+        color-scheme: dark; /* Bật chế độ Dark Mode */
+    }
+
+        /* Lưới kim loại mờ viễn tưởng */
+        body.goth-shell::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background-image: linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+            background-size: 60px 60px;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+header, main, footer {
+    position: relative;
+    z-index: auto;
+}
+
+/* ==================== WRAPPER ==================== */
+.wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+@media (min-width: 768px) {
+    .wrapper > .flex-grow-1 {
+        margin-left: 280px;
+        min-width: 0;
+    }
+}
+
+/* ==================== SIDEBAR – GOTHIC CONTROL PANEL ==================== */
+.sidebar {
+    width: 280px;
+    background: linear-gradient(180deg, #111317 0%, #0b0c0f 100%) !important;
+    border-right: 1px solid var(--line) !important;
+    box-shadow: 4px 0 25px rgba(0,0,0,0.8) !important;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1020;
+    overflow-y: auto;
+    padding-top: 1rem;
+}
+
+.sidebar-brand {
+    font-family: var(--font-head);
+    font-size: 1.65rem;
+    color: var(--accent);
+    letter-spacing: 0.08em;
+    text-align: center;
+    margin-bottom: 2rem;
+    text-shadow: 0 0 15px rgba(201,161,91,0.4);
+}
+
+.nav-group-title {
+    font-family: var(--font-head);
+    font-size: 0.85rem;
+    color: var(--accent);
+    padding: 0.75rem 1.25rem 0.25rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.sidebar .nav-link {
+    color: var(--muted) !important;
+    padding: 0.75rem 1.25rem;
+    border-left: 4px solid transparent;
+    transition: all 0.2s ease;
+    font-family: var(--font-ui);
+    letter-spacing: 0 !important;
+    font-weight: 500;
+}
+
+    .sidebar .nav-link:hover,
+    .sidebar .nav-link.active {
+        background: linear-gradient(90deg, rgba(201,161,91,0.1) 0%, transparent 100%) !important;
+        color: var(--text) !important;
+        border-left-color: var(--accent);
+        box-shadow: inset 4px 0 0 var(--accent);
+    }
+
+.sidebar .toggle-icon {
+    color: #4a5568 !important;
+}
+
+/* ==================== TOPBAR ==================== */
+.topbar {
+    height: 68px;
+    background: linear-gradient(90deg, #111317 0%, #16181d 100%) !important;
+    border-bottom: 1px solid var(--line) !important;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5) !important;
+    backdrop-filter: blur(8px);
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+    padding: 0 1.5rem;
+}
+
+.topbar-title-text {
+    color: var(--text) !important;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* ==================== NAVBAR (Bootstrap) ==================== */
+.navbar {
+    background: rgba(17, 19, 23, 0.95) !important;
+    border-bottom: 1px solid var(--line) !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(6px);
+    position: relative;
+    z-index: 1030;
+}
+
+.navbar-brand {
+    font-family: var(--font-head);
+    color: var(--accent) !important;
+    letter-spacing: 0.05em;
+}
+
+/* ==================== MAIN LAYOUT ==================== */
+main[role="main"] {
+    flex: 1;
+    margin-top: 0.5rem;
+}
+
+    /* Layout đang có .container-fluid bọc ngoài + .metal-panel bên trong.
+       Không vẽ card ở lớp bọc ngoài để tránh nền bị chồng 2 lớp. */
+    main[role="main"] > .container-fluid {
+        background: transparent;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+        padding: 0;
+    }
+
+/* Ẩn tiêu đề đầu tiên trong panel nếu Layout đã render .page-title ở trên */
+.page-title + .metal-panel > h1:first-child,
+.page-title + .metal-panel > h2:first-child {
+    display: none;
+}
+
+/* ==================== METAL PANEL (Dark Gunmetal) ==================== */
+.metal-panel {
+    background: var(--card-bg);
+    border: 1px solid var(--line);
+    /* Bóng đổ sâu để tạo cảm giác phiến kim loại dày */
+    box-shadow: 0 15px 35px rgba(0,0,0,0.6), inset 0 0 15px rgba(255,255,255,0.03);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* ==================== TYPOGRAPHY ==================== */
+h1, h2, h3, h4, h5 {
+    font-family: var(--font-head);
+    letter-spacing: 0.04em;
+    color: #f8fafc; /* Trắng sáng */
+    text-shadow: 0 2px 5px rgba(0,0,0,0.8); /* Bóng đen đậm nổi bật */
+}
+
+p, span, small, li, label, input, select, textarea, button {
+    font-family: var(--font-ui);
+    letter-spacing: 0 !important;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+    font-family: var(--font-ui);
+    letter-spacing: 0 !important;
+}
+
+    a:hover {
+        color: #e5c17c;
+    }
+
+/* ==================== BUTTONS ==================== */
+.btn {
+    border-radius: 8px;
+    transition: transform .15s ease, box-shadow .15s ease;
+    font-family: var(--font-ui);
+    letter-spacing: 0 !important;
+}
+
+.btn-primary {
+    color: #000;
+    background: linear-gradient(180deg, #e5c17c, #c9a15b);
+    border-color: #a67c3d;
+    font-weight: 600;
+}
+
+.btn-outline-primary {
+    color: var(--muted);
+    border-color: var(--line);
+}
+
+    .btn-outline-primary:hover {
+        background: rgba(201, 161, 91, 0.15);
+        border-color: var(--accent);
+        color: var(--text);
+    }
+
+/* Metal button */
+.btn-metal {
+    background: linear-gradient(180deg, #c9a15b, #a67c3d);
+    color: #111;
+    font-weight: 700;
+    border: 1px solid #a67c3d;
+    box-shadow: 0 4px 0 #6b4f1f;
+    transition: all 0.15s ease;
+}
+
+    .btn-metal:active {
+        transform: translateY(3px);
+        box-shadow: 0 1px 0 #6b4f1f;
+    }
+
+/* ==================== FORMS ==================== */
+.form-control, .form-select {
+    background: #0d0f12; /* Form nhập liệu màu đen sâu */
+    border: 1px solid var(--line);
+    color: var(--text);
+    font-family: var(--font-ui);
+    letter-spacing: 0 !important;
+}
+
+    .form-control:focus, .form-select:focus {
+        border-color: var(--accent);
+        box-shadow: 0 0 0 0.2rem rgba(201, 161, 91, 0.2);
+        background: #111317;
+        color: var(--text);
+    }
+
+    .form-control::placeholder {
+        color: #4a5568;
+    }
+
+select option {
+    background: #1a1c23;
+    color: var(--text);
+}
+
+/* ==================== TABLE ==================== */
+.table {
+    color: var(--text);
+    font-family: var(--font-ui);
+    letter-spacing: 0 !important;
+}
+
+    .table th, .table td {
+        border-color: var(--line);
+    }
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    color: var(--text);
+    background: rgba(255, 255, 255, 0.02);
+}
+
+/* ==================== FOOTER ==================== */
+.footer {
+    margin-top: 1rem;
+    border-top: 1px solid var(--line) !important;
+    color: var(--muted) !important;
+    line-height: 60px;
+    position: static;
+    background: transparent;
+    font-family: var(--font-ui);
+    letter-spacing: 0 !important;
+}
+
+/* =========================
+   LOGIN PARTIAL (USER PROFILE)
+   ========================= */
+.gg-auth-nav {
+    font-family: var(--font-ui);
+    letter-spacing: 0 !important;
+}
+
+.gg-user-wrap .dropdown-toggle::after {
+    margin-left: .5rem;
+    border-top-color: var(--text);
+}
+
+.gg-user-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: .6rem;
+    padding: .35rem .75rem;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: #1a1c23; /* Nút xám tối */
+    color: var(--text) !important;
+    font-family: var(--font-ui);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+    .gg-user-btn:hover,
+    .gg-user-btn:focus {
+        color: #fff !important;
+        border-color: var(--accent);
+        box-shadow: 0 0 0 .2rem rgba(201, 161, 91, .15);
+    }
+
+.gg-avatar {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: inline-grid;
+    place-items: center;
+    font-weight: 700;
+    color: #111;
+    background: linear-gradient(135deg, #e5c17c, #c9a15b);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    font-family: var(--font-head);
+}
+
+.gg-meta {
+    display: grid;
+    line-height: 1.05;
+    text-align: left;
+}
+
+.gg-name {
+    font-weight: 700;
+    font-size: .95rem;
+    color: var(--text) !important;
+    font-family: var(--font-ui);
+}
+
+.gg-id {
+    font-size: .78rem;
+    color: var(--muted) !important;
+    font-family: var(--font-ui);
+}
+
+/* Dropdown menu */
+.gg-user-menu.dropdown-menu {
+    min-width: 300px;
+    border-radius: 14px;
+    border: 1px solid var(--accent);
+    background: #111317; /* Khung menu tối */
+    color: var(--text);
+    padding: .45rem;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.8);
+    pointer-events: auto !important;
+    z-index: 1040 !important;
+    font-family: var(--font-ui);
+}
+
+.gg-user-menu .dropdown-item,
+.gg-user-menu .dropdown-item-text {
+    white-space: nowrap;
+    line-height: 1.2 !important;
+    font-family: var(--font-ui);
+    color: var(--text);
+}
+
+.gg-menu-title {
+    font-family: var(--font-head);
+    color: #f8fafc;
+    font-weight: 700;
+}
+
+.gg-menu-sub {
+    font-size: .82rem;
+    color: var(--muted);
+}
+
+.gg-role-pill {
+    display: inline-block;
+    padding: .25rem .65rem;
+    border-radius: 999px;
+    border: 1px solid rgba(201, 161, 91, .5);
+    background: rgba(201, 161, 91, .1);
+    color: var(--accent);
+    font-weight: 700;
+    font-size: .82rem;
+}
+
+.gg-menu-link {
+    color: var(--text);
+    border-radius: 10px;
+}
+
+    .gg-menu-link:hover,
+    .gg-menu-link:focus {
+        background: rgba(201, 161, 91, .15);
+        color: var(--accent);
+    }
+
+.gg-user-menu .gg-logout {
+    display: block;
+    width: 100%;
+    padding: .55rem .85rem;
+    border-radius: 10px;
+    color: #ff8a8a !important;
+    background: rgba(220, 53, 69, 0.1);
+    border: 1px solid rgba(220, 53, 69, 0.2);
+}
+
+    .gg-user-menu .gg-logout:hover,
+    .gg-user-menu .gg-logout:focus {
+        background: rgba(220, 53, 69, 0.2);
+        border-color: rgba(220, 53, 69, 0.4);
+        color: #ffb3b3 !important;
+    }
+
+/* =========================
+   READABILITY FIX (DARK GOTHIC UI)
+   ========================= */
+body.goth-shell,
+body.goth-shell p,
+body.goth-shell span,
+body.goth-shell li,
+body.goth-shell small,
+body.goth-shell label,
+body.goth-shell .form-label,
+body.goth-shell .col-form-label,
+body.goth-shell .form-check-label,
+body.goth-shell .input-group-text {
+    color: var(--text) !important;
+}
+
+    body.goth-shell .text-muted,
+    body.goth-shell .form-text {
+        color: var(--muted) !important;
+    }
+
+    body.goth-shell .form-control,
+    body.goth-shell .form-select,
+    body.goth-shell textarea,
+    body.goth-shell input[type="text"],
+    body.goth-shell input[type="email"],
+    body.goth-shell input[type="password"],
+    body.goth-shell input[type="number"],
+    body.goth-shell input[type="search"] {
+        background: #0d0f12 !important;
+        color: var(--text) !important;
+        border-color: var(--line) !important;
+        caret-color: var(--text);
+    }
+
+        body.goth-shell .form-control::placeholder {
+            color: #4a5568 !important;
+            opacity: 1;
+        }
+
+    body.goth-shell select option {
+        background: #111317;
+        color: var(--text);
+    }
+
+/* =========================
+   ANTI-SHAKE PATCH
+   ========================= */
+.btn:hover,
+.g-btn:hover,
+.metal-panel:hover {
+    transform: none !important;
+}
+
+.btn:hover,
+.g-btn:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+body.modal-open {
+    padding-right: 0 !important;
+}
+
+/* Mobile Offcanvas (Dark Gothic) */
+.offcanvas {
+    background: linear-gradient(180deg, #111317 0%, #0b0c0f 100%) !important;
+}
+
+.offcanvas-header {
+    border-bottom: 1px solid var(--line) !important;
+}
+
+.offcanvas-title {
+    color: var(--accent) !important;
+    font-family: var(--font-head);
+    font-weight: bold;
+}
+
+.offcanvas-body .nav-link {
+    color: var(--muted) !important;
+}
+
+.modal-backdrop {
+    z-index: 1050 !important;
+}
+
+.modal {
+    z-index: 1055 !important;
+}
+
+/* =========================
+   SIDEBAR COLLAPSE (Desktop)
+   ========================= */
+:root {
+    --sidebar-w: 280px;
+    --sidebar-w-collapsed: 84px;
+}
+
+.sidebar {
+    width: var(--sidebar-w);
+    transition: width .22s ease;
+}
+
+@media (min-width: 768px) {
+    .wrapper > .flex-grow-1 {
+        margin-left: var(--sidebar-w);
+        transition: margin-left .22s ease;
+    }
+}
+
+body.sidebar-collapsed .sidebar {
+    width: var(--sidebar-w-collapsed);
+}
+
+@media (min-width: 768px) {
+    body.sidebar-collapsed .wrapper > .flex-grow-1 {
+        margin-left: var(--sidebar-w-collapsed);
+    }
+}
+
+body.sidebar-collapsed .sidebar .nav-link {
+    padding: .75rem .9rem;
+    display: flex;
+    align-items: center;
+    gap: .65rem;
+}
+
+body.sidebar-collapsed .sidebar .nav-group-title {
+    display: none;
+}
+
+body.sidebar-collapsed .sidebar .sidebar-brand {
+    font-size: 1.15rem;
+    letter-spacing: .02em;
+    margin-bottom: 1rem;
+}
+
+body.sidebar-collapsed .sidebar .nav-link {
+    white-space: nowrap;
+}
+
+    body.sidebar-collapsed .sidebar .nav-link .link-text {
+        display: none;
+    }
+
+    body.sidebar-collapsed .sidebar .nav-link i + * {
+        display: none;
+    }
+
+body.sidebar-collapsed .sidebar .nav-link {
+    position: relative;
+}
+
+    body.sidebar-collapsed .sidebar .nav-link[title] {
+        cursor: pointer;
+    }
+
+.nav-link-toggle {
+    width: 100%;
+    border: 0;
+    background: transparent;
+    text-align: left;
+    cursor: pointer;
+}
+
+    .nav-link-toggle .toggle-icon {
+        transition: transform .2s ease;
+    }
+
+    .nav-link-toggle[aria-expanded="true"] .toggle-icon {
+        transform: rotate(180deg);
+    }
+
+.nav-submenu .nav-link {
+    padding-left: 2.5rem;
+    font-size: .95rem;
+}
+
+.btn-sidebar-toggle {
+    color: var(--text) !important;
+    opacity: .9;
+}
+
+    .btn-sidebar-toggle:hover {
+        opacity: 1;
+    }
+
+body.sidebar-collapsed .sidebar .brand-text {
+    display: none;
+}
+
+body.sidebar-collapsed .sidebar .sidebar-brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+    body.sidebar-collapsed .sidebar .sidebar-brand i {
+        margin-right: 0 !important;
+    }
+/* Footer xanh xam cho giao dien gothic */
+body.goth-shell footer.border-top.py-3.text-center.small {
+    background: linear-gradient(180deg, #2b3440 0%, #1f2731 100%) !important;
+    border-top: 1px solid #4b5a6b !important;
+    color: #cfd8e3 !important;
+    text-shadow: none !important;
+}
+body.goth-shell footer.border-top.py-3.text-center.small {
+    background: linear-gradient(180deg, rgba(17, 24, 39, 0.92), rgba(10, 16, 26, 0.96)) !important;
+    border-top: 1px solid rgba(76, 94, 115, 0.9) !important;
+    color: #d5e0ee !important;
+    text-shadow: 0 0 10px rgba(120, 170, 220, 0.25) !important;
+    box-shadow: inset 0 1px 0 rgba(173, 216, 230, 0.08), 0 -8px 24px rgba(6, 12, 20, 0.55);
+    letter-spacing: 0.3px;
+}
+body.goth-shell footer.border-top.py-3.text-center.small {
+    background: linear-gradient(180deg, rgba(20, 28, 40, 0.96) 0%, rgba(10, 16, 26, 0.98) 100%) !important;
+    border-top: 1px solid rgba(94, 112, 136, 0.9) !important;
+    color: #d4af37 !important; /* vàng đồng */
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.35) !important;
+    box-shadow: inset 0 1px 0 rgba(173, 216, 230, 0.08), 0 -8px 24px rgba(6, 12, 20, 0.55);
+    letter-spacing: 0.3px;
+    font-weight: 600;
+}
+/* Tắt nền/panel lớp 2 trên toàn hệ thống */
+.metal-panel {
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+}

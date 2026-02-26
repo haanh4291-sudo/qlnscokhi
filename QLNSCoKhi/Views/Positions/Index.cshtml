@@ -1,0 +1,48 @@
+﻿@{
+    ViewData["Title"] = "Chức vụ";
+}
+
+<h2>Chức vụ</h2>
+
+<div id="toastBox"></div>
+
+@if (User.IsInRole("HR"))
+{
+    <p>
+        <button id="btnCreatePos" class="btn btn-primary" type="button">+ Thêm chức vụ</button>
+    </p>
+}
+
+<table class="table table-bordered table-striped align-middle">
+    <thead>
+        <tr>
+            <th>Tên</th>
+            <th>Mô tả</th>
+            <th>Trạng thái</th>
+            <th style="width:360px;"></th>
+        </tr>
+    </thead>
+    <tbody id="posTbody">
+        <!-- JS render -->
+    </tbody>
+</table>
+
+<!-- Modal -->
+<div class="modal fade" id="posModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="posModalTitle"></h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" id="posModalBody"></div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        window.__isHR = @User.IsInRole("HR").ToString().ToLower();
+    </script>
+    <script src="~/js/positions-1page.js" asp-append-version="true"></script>
+}

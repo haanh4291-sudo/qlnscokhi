@@ -1,0 +1,46 @@
+﻿@{
+    ViewData["Title"] = "Access denied";
+}
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] - QLNSCoKhi</title>
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/access-denied-403.css" asp-append-version="true" />
+</head>
+<body>
+    <main class="container-403" role="main" aria-labelledby="err-title" aria-describedby="err-desc">
+        <div class="card-goth" role="article" aria-labelledby="err-title" aria-describedby="err-desc">
+            <header class="card-head">
+                <h1 id="err-title" class="display-403">403</h1>
+                <h2 class="subtitle-403">Access denied</h2>
+            </header>
+
+            <div class="divider" aria-hidden="true"></div>
+
+            <section id="err-desc" class="text-center">
+                <p class="msg">
+                    <strong>Bạn không có quyền truy cập tài nguyên này.</strong>
+                    <br />
+                    Nếu bạn nghĩ đây là lỗi phân quyền, vui lòng liên hệ Admin để được cấp quyền.
+                </p>
+
+                <div class="actions" role="group" aria-label="Actions">
+                    <a class="btn-goth btn-primary-goth" asp-controller="Home" asp-action="Index" title="Về trang chủ">Về trang chủ</a>
+                    <a class="btn-goth btn-outline-goth" asp-area="Identity" asp-page="/Account/Login" title="Đăng nhập">Đăng nhập</a>
+                </div>
+            </section>
+
+            <div class="footer-note" aria-hidden="true">
+                <small>QLNSCoKhi - <span class="accent-text">Bảo mật</span></small>
+            </div>
+        </div>
+    </main>
+
+    <script src="~/js/access-denied-403.js" asp-append-version="true"></script>
+</body>
+</html>

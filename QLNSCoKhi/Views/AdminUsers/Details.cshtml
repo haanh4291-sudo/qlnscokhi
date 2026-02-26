@@ -1,0 +1,26 @@
+﻿@model QLNSCoKhi.ViewModels.AdminUsers.AdminUserDetailsVm
+@{
+    ViewData["Title"] = "Chi tiết user";
+}
+
+<h2>Chi tiết user</h2>
+
+<table class="table table-bordered">
+    <tr><th>Email</th><td>@Model.Email</td></tr>
+    <tr><th>EmailConfirmed</th><td>@Model.EmailConfirmed</td></tr>
+    <tr><th>Role</th><td>@Model.RoleText</td></tr>
+    <tr><th>Họ tên</th><td>@Model.FullName</td></tr>
+    <tr><th>Mã NV</th><td>@Model.EmployeeCode</td></tr>
+    <tr><th>Phòng ban</th><td>@Model.DepartmentName</td></tr>
+    <tr><th>Chức vụ</th><td>@Model.PositionName</td></tr>
+    <tr><th>IsActive</th><td>@(Model.IsActive ? "Đang hoạt động" : "Ngừng hoạt động")</td></tr>
+    <tr>
+        <th>Trạng thái đăng nhập</th>
+        <td>
+            @(Model.IsLockedOut ? $"Đang khóa đến {Model.LockoutEnd}" : "Đang hoạt động")
+        </td>
+    </tr>
+</table>
+
+<a class="btn btn-primary" asp-action="Edit" asp-route-userId="@Model.UserId">Sửa</a>
+<a class="btn btn-secondary" asp-action="Index">Quay lại</a>

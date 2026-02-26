@@ -1,0 +1,89 @@
+﻿@model QLNSCoKhi.ViewModels.AdminUsers.AdminLockVm
+@{
+    ViewData["Title"] = "Khóa tài khoản";
+}
+
+<h2>Khóa/Mở khóa tài khoản</h2>
+
+<div class="mb-2">
+    <b>User:</b> @Model.Email
+</div>
+
+<form asp-action="Lock" method="post">
+    @Html.AntiForgeryToken()
+
+    <input type="hidden" asp-for="UserId" />
+    <input type="hidden" asp-for="Email" />
+
+    <div asp-validation-summary="All" class="text-danger mb-3"></div>
+
+    <div class="mb-3">
+        <label class="form-label">Chế độ</label>
+        <select asp-for="Mode" class="form-select" id="modeSelect">
+            <option value="minutes">Khóa theo phút</option>
+            <option value="hours">Khóa theo giờ</option>
+            <option value="days">Khóa theo ngày</option>
+            <option value="until">Khóa đến ngày/giờ cụ thể</option>
+            <option value="unlock">Mở khóa ngay</option>
+        </select>
+        <span asp-validation-for="Mode" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3" id="durationBox">
+        <label class="form-label">Thời lượng</label>
+        <input asp-for="Duration" type="number" min="1" class="form-control" />
+        <span asp-validation-for="Duration" class="text-danger"></span>
+        <div class="form-text">Nhập số phút / giờ / ngày (tùy chế độ).</div>
+    </div>
+
+    <div class="mb-3" id="untilBox" style="display:none;">
+        <label class="form-label">Khóa đến</label>
+
+        @{
+            // datetime-local cần format yyyy-MM-ddTHH:mm
+            var lockUntilValue = Model.LockUntil.HasValue
+            ? Model.LockUntil.Value.ToString("yyyy-MM-ddTHH:mm")
+            : "";
+        }
+
+        <input name="LockUntil"
+               id="LockUntil"
+               type="datetime-local"
+               class="form-control"
+               value="@lockUntilValue" />
+
+        <span asp-validation-for="LockUntil" class="text-danger"></span>
+        <div class="form-text">Chọn thời điểm (giờ máy tính của bạn).</div>
+    </div>
+
+    <button type="submit" class="btn btn-danger">Xác nhận</button>
+    <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        (function () {
+            const mode = document.getElementById('modeSelect');
+            const durationBox = document.getElementById('durationBox');
+            const untilBox = document.getElementById('untilBox');
+
+            function toggle() {
+                const v = mode.value;
+                if (v === 'until') {
+                    untilBox.style.display = '';
+                    durationBox.style.display = 'none';
+                } else if (v === 'unlock') {
+                    untilBox.style.display = 'none';
+                    durationBox.style.display = 'none';
+                } else {
+                    untilBox.style.display = 'none';
+                    durationBox.style.display = '';
+                }
+            }
+
+            mode.addEventListener('change', toggle);
+            toggle();
+        })();
+    </script>
+}

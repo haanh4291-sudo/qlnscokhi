@@ -1,0 +1,981 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\models\\shift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\models\\shift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\controllers\\api\\shiftsapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\controllers\\api\\shiftsapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\controllers\\shiftscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\controllers\\shiftscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\wwwroot\\js\\shifts-1page.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\wwwroot\\js\\shifts-1page.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\views\\shifts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\views\\shifts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\controllers\\api\\positionsapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\controllers\\api\\positionsapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\controllers\\api\\employeesapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\controllers\\api\\employeesapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\areas\\identity\\pages\\account\\manage\\avatar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\areas\\identity\\pages\\account\\manage\\avatar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\areas\\identity\\pages\\account\\manage\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\areas\\identity\\pages\\account\\manage\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\areas\\identity\\pages\\account\\manage\\_managenav.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\areas\\identity\\pages\\account\\manage\\_managenav.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\areas\\identity\\pages\\account\\manage\\managenavpages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\areas\\identity\\pages\\account\\manage\\managenavpages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\areas\\identity\\pages\\account\\manage\\email.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\areas\\identity\\pages\\account\\manage\\email.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\areas\\identity\\pages\\account\\accessdenied.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\areas\\identity\\pages\\account\\accessdenied.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\areas\\identity\\pages\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\areas\\identity\\pages\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\areas\\identity\\pages\\account\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\areas\\identity\\pages\\account\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\areas\\identity\\pages\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\areas\\identity\\pages\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\views\\departments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\views\\departments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\wwwroot\\js\\departments-1page.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\wwwroot\\js\\departments-1page.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\controllers\\api\\departmentsapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\controllers\\api\\departmentsapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\wwwroot\\js\\positions-1page.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\wwwroot\\js\\positions-1page.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\views\\positions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\views\\positions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\data\\migrations\\20260224070103_adddepartmentcodesafe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\data\\migrations\\20260224070103_adddepartmentcodesafe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\controllers\\api\\authapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\controllers\\api\\authapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\models\\dto\\setactivedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\models\\dto\\setactivedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\models\\dto\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\models\\dto\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\controllers\\positionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\controllers\\positionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\views\\departments\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\views\\departments\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\views\\departments\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\views\\departments\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\views\\departments\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\views\\departments\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\views\\departments\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\views\\departments\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\wwwroot\\js\\gothic-login.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\wwwroot\\js\\gothic-login.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\wwwroot\\js\\employees-hr-1page.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\wwwroot\\js\\employees-hr-1page.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\wwwroot\\js\\api-demo.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\wwwroot\\js\\api-demo.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\views\\positions\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\views\\positions\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\views\\employees\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\views\\employees\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\controllers\\api\\hrusersapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\controllers\\api\\hrusersapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\wwwroot\\images\\cokhi.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\wwwroot\\images\\cokhi.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|d:\\laptrinhwebdoan\\qlnscokhi\\qlnscokhi\\data\\migrations\\20260224145225_addshift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB664655-2573-FB27-5E0F-F10A6CF774D6}|QLNSCoKhi\\QLNSCoKhi.csproj|solutionrelative:qlnscokhi\\data\\migrations\\20260224145225_addshift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "shifts-1page.js",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\wwwroot\\js\\shifts-1page.js",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\wwwroot\\js\\shifts-1page.js",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\wwwroot\\js\\shifts-1page.js",
+              "RelativeToolTip": "QLNSCoKhi\\wwwroot\\js\\shifts-1page.js",
+              "ViewState": "AgIAACIBAAAAAAAAAAAowCsBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-02-24T18:32:03.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Views\\Shifts\\Index.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Views\\Shifts\\Index.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Views\\Shifts\\Index.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Views\\Shifts\\Index.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T18:31:14.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "QLNSCoKhi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-24T15:25:24.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ShiftsApiController.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Controllers\\Api\\ShiftsApiController.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Controllers\\Api\\ShiftsApiController.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Controllers\\Api\\ShiftsApiController.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Controllers\\Api\\ShiftsApiController.cs",
+              "ViewState": "AgIAALgAAAAAAAAAAAAAAJwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T15:14:44.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Shift.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Models\\Shift.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Models\\Shift.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Models\\Shift.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Models\\Shift.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T14:33:25.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "QLNSCoKhi\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAKYCAAAAAAAAAAAowLYCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-02-23T21:11:03.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAtwIoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-23T18:09:25.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "site.js",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\wwwroot\\js\\site.js",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "QLNSCoKhi\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-02-23T21:10:59.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ShiftsController.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Controllers\\ShiftsController.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Controllers\\ShiftsController.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Controllers\\ShiftsController.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Controllers\\ShiftsController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T18:33:12.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "20260224145225_AddShift.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Data\\Migrations\\20260224145225_AddShift.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Data\\Migrations\\20260224145225_AddShift.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Data\\Migrations\\20260224145225_AddShift.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Data\\Migrations\\20260224145225_AddShift.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAcwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T14:52:26.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Program.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Program.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Program.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Program.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAqwIYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T08:31:05.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Data\\SeedData.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Data\\SeedData.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Data\\SeedData.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Data\\SeedData.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAcwGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T06:13:35.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAABgBAAAAAAAAAAAgwDYBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-23T17:48:52.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PositionsApiController.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Controllers\\Api\\PositionsApiController.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Controllers\\Api\\PositionsApiController.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Controllers\\Api\\PositionsApiController.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Controllers\\Api\\PositionsApiController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA3wBAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:59:52.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Models\\Employee.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Models\\Employee.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Models\\Employee.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T08:19:06.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmployeesApiController.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Controllers\\Api\\EmployeesApiController.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Controllers\\Api\\EmployeesApiController.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Controllers\\Api\\EmployeesApiController.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Controllers\\Api\\EmployeesApiController.cs",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAAAEQBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:02:58.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwFUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T06:13:37.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_ManageNav.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T09:49:31.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Avatar.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Manage\\Avatar.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Manage\\Avatar.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Manage\\Avatar.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Manage\\Avatar.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T10:01:11.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ManageNavPages.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T10:02:10.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T10:25:05.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Email.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Manage\\Email.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Manage\\Email.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Manage\\Email.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Manage\\Email.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T09:47:54.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\ScaffoldingReadMe.txt",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "QLNSCoKhi\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-02-24T09:47:44.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DepartmentsController.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Controllers\\DepartmentsController.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Controllers\\DepartmentsController.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Controllers\\DepartmentsController.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Controllers\\DepartmentsController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAD4vw8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T06:14:51.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AccessDenied.cshtml.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T09:13:40.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Controllers\\EmployeesController.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAKEBAAAAAAAAAAAiwMABAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T06:14:40.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T09:13:36.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAA2wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T09:13:26.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T09:13:14.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T09:12:52.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T09:12:54.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T09:13:02.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T09:13:07.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T09:13:03.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T09:12:56.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAiwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-23T18:04:21.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Views\\Departments\\Index.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Views\\Departments\\Index.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Views\\Departments\\Index.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Views\\Departments\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T06:10:42.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "departments-1page.js",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\wwwroot\\js\\departments-1page.js",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\wwwroot\\js\\departments-1page.js",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\wwwroot\\js\\departments-1page.js",
+              "RelativeToolTip": "QLNSCoKhi\\wwwroot\\js\\departments-1page.js",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAwwAYBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-02-24T07:18:30.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DepartmentsApiController.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Controllers\\Api\\DepartmentsApiController.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Controllers\\Api\\DepartmentsApiController.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Controllers\\Api\\DepartmentsApiController.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Controllers\\Api\\DepartmentsApiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T06:04:17.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Views\\Positions\\Index.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Views\\Positions\\Index.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Views\\Positions\\Index.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Views\\Positions\\Index.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAiwC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-23T21:07:17.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "20260224070103_AddDepartmentCodeSafe.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Data\\Migrations\\20260224070103_AddDepartmentCodeSafe.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Data\\Migrations\\20260224070103_AddDepartmentCodeSafe.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Data\\Migrations\\20260224070103_AddDepartmentCodeSafe.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Data\\Migrations\\20260224070103_AddDepartmentCodeSafe.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAADwvz8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T07:01:03.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Models\\Department.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Models\\Department.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Models\\Department.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAcwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T06:07:14.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "positions-1page.js",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\wwwroot\\js\\positions-1page.js",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\wwwroot\\js\\positions-1page.js",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\wwwroot\\js\\positions-1page.js",
+              "RelativeToolTip": "QLNSCoKhi\\wwwroot\\js\\positions-1page.js",
+              "ViewState": "AgIAAAoBAAAAAAAAAAAuwAUBAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-02-23T21:11:44.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AuthApiController.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Controllers\\Api\\AuthApiController.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Controllers\\Api\\AuthApiController.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Controllers\\Api\\AuthApiController.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Controllers\\Api\\AuthApiController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowEAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T06:15:07.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "SetActiveDto.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Models\\Dto\\SetActiveDto.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Models\\Dto\\SetActiveDto.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Models\\Dto\\SetActiveDto.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Models\\Dto\\SetActiveDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:34:09.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "LoginResponseDto.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Models\\Dto\\LoginResponseDto.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Models\\Dto\\LoginResponseDto.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Models\\Dto\\LoginResponseDto.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Models\\Dto\\LoginResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T06:21:52.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T06:13:22.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Views\\Departments\\Edit.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Views\\Departments\\Edit.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Views\\Departments\\Edit.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Views\\Departments\\Edit.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAcwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T06:10:26.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Views\\Departments\\Details.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Views\\Departments\\Details.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Views\\Departments\\Details.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Views\\Departments\\Details.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAcwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T06:10:08.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Views\\Departments\\Delete.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Views\\Departments\\Delete.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Views\\Departments\\Delete.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Views\\Departments\\Delete.cshtml",
+              "ViewState": "AgIAACkAAAAAAAAAAAAcwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T06:09:57.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "PositionsController.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Controllers\\PositionsController.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Controllers\\PositionsController.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Controllers\\PositionsController.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Controllers\\PositionsController.cs",
+              "ViewState": "AgIAAP0AAAAAAAAAAAAcwAkBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:53:07.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Views\\Departments\\Create.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Views\\Departments\\Create.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Views\\Departments\\Create.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Views\\Departments\\Create.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAwwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T06:09:38.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "gothic-login.js",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\wwwroot\\js\\gothic-login.js",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\wwwroot\\js\\gothic-login.js",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\wwwroot\\js\\gothic-login.js",
+              "RelativeToolTip": "QLNSCoKhi\\wwwroot\\js\\gothic-login.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-02-23T21:10:54.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "api-demo.js",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\wwwroot\\js\\api-demo.js",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\wwwroot\\js\\api-demo.js",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\wwwroot\\js\\api-demo.js",
+              "RelativeToolTip": "QLNSCoKhi\\wwwroot\\js\\api-demo.js",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-02-23T21:10:38.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Views\\Positions\\Delete.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Views\\Positions\\Delete.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Views\\Positions\\Delete.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Views\\Positions\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-23T20:47:23.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "employees-hr-1page.js",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\wwwroot\\js\\employees-hr-1page.js",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\wwwroot\\js\\employees-hr-1page.js",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\wwwroot\\js\\employees-hr-1page.js",
+              "RelativeToolTip": "QLNSCoKhi\\wwwroot\\js\\employees-hr-1page.js",
+              "ViewState": "AgIAALQBAAAAAAAAAAAiwNYBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-02-23T20:15:29.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Views\\Employees\\Index.cshtml",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Views\\Employees\\Index.cshtml",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Views\\Employees\\Index.cshtml",
+              "RelativeToolTip": "QLNSCoKhi\\Views\\Employees\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAiwF4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-23T20:05:58.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "HrUsersApiController.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Controllers\\Api\\HrUsersApiController.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Controllers\\Api\\HrUsersApiController.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Controllers\\Api\\HrUsersApiController.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Controllers\\Api\\HrUsersApiController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwDkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:13:14.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "CoKhi.jpg -  [English (United States)] - Bitmap [496x503, 32 bit, JPG]",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\wwwroot\\images\\CoKhi.jpg",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\wwwroot\\images\\CoKhi.jpg",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\wwwroot\\images\\CoKhi.jpg -  [English (United States)] - Bitmap [496x503, 32 bit, JPG]",
+              "RelativeToolTip": "QLNSCoKhi\\wwwroot\\images\\CoKhi.jpg -  [English (United States)] - Bitmap [496x503, 32 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-02-23T19:08:05.745Z",
+              "EditorCaption": " -  [English (United States)] - Bitmap [496x503, 32 bit, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "D:\\lapTrinhWebDoAn\\QLNSCoKhi\\QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "QLNSCoKhi\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T18:54:11.761Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

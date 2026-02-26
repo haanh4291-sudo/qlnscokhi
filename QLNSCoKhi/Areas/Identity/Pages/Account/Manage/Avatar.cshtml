@@ -1,0 +1,42 @@
+﻿@page
+@{
+    ViewData["Title"] = "Avatar";
+    ViewData["ActivePage"] = "Avatar";
+    var returnUrl = $"{HttpContext.Request.Path}{HttpContext.Request.QueryString}";
+}
+
+<h3 style="font-family:'Be Vietnam Pro', sans-serif; font-weight:700; letter-spacing:0.5px;">
+    Đổi ảnh đại diện
+</h3>
+
+@if (TempData["ok"] != null)
+{
+    <div class="alert alert-success">@TempData["ok"]</div>
+}
+@if (TempData["err"] != null)
+{
+    <div class="alert alert-danger">@TempData["err"]</div>
+}
+
+<form asp-controller="Employees" asp-action="UploadMyAvatar" method="post" enctype="multipart/form-data">
+    @Html.AntiForgeryToken()
+    <input type="hidden" name="returnUrl" value="@returnUrl" />
+
+    <div class="mb-3">
+        <label class="form-label" style="font-family:'Be Vietnam Pro', sans-serif;">
+            Chọn ảnh mới
+        </label>
+        <input class="form-control" type="file" name="avatar" accept="image/*" />
+        <div class="form-text" style="font-family:'Be Vietnam Pro', sans-serif;">
+            Hỗ trợ .jpg/.jpeg/.png/.webp (tối đa 2MB)
+        </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Tải lên</button>
+</form>
+
+<form asp-controller="Employees" asp-action="RemoveMyAvatar" method="post" class="mt-3">
+    @Html.AntiForgeryToken()
+    <input type="hidden" name="returnUrl" value="@returnUrl" />
+    <button type="submit" class="btn btn-outline-danger">Xóa avatar</button>
+</form>

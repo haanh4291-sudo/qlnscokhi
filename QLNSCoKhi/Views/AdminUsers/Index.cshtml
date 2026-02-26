@@ -1,0 +1,252 @@
+﻿@{
+    ViewData["Title"] = "Quản lý User";
+}
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Cinzel:wght@400;500;700&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="~/css/gothic-admin-users.css" asp-append-version="true" />
+
+<style>
+    /* Ẩn tiêu đề dư thừa từ Layout */
+    .page-title {
+        display: none !important;
+    }
+
+    /* =======================================================
+           1. ĐÂY CHÍNH LÀ LỚP KHOANH ĐỎ BẠN YÊU CẦU
+           Ép lớp vỏ .metal-panel của Layout thành BẠC ÁNH KIM
+           ======================================================= */
+    .metal-panel {
+        /* Nền Bạc Sáng Kim Loại */
+        background: linear-gradient(135deg, #e4e9f0 0%, #f8fafc 50%, #cbd5e1 100%) !important;
+        border: 1px solid #94a3b8 !important;
+        /* Bóng đổ tạo độ dày + hắt sáng pha lê */
+        box-shadow: 0 15px 35px rgba(0,0,0,0.1), inset 0 0 20px rgba(255,255,255,0.9) !important;
+        /* Tạo lớp viền rộng 25px bọc quanh khối đen bên trong */
+        padding: 25px !important;
+        border-radius: 12px !important;
+    }
+
+
+    /* =======================================================
+           2. LỚP LÕI BÊN TRONG: GIỮ NGUYÊN ĐEN ÁNH KIM
+           ======================================================= */
+    .silver-hud-panel {
+        position: relative;
+        /* Vẫn giữ nền Đen Kim Loại cho khối Quản lý User */
+        background: linear-gradient(135deg, #1e2024 0%, #2a2d33 50%, #1e2024 100%);
+        border: 1px solid #4a4d55;
+        border-radius: 4px;
+        padding: 40px;
+        box-shadow: 0 20px 50px rgba(0,0,0,0.6), inset 0 0 30px rgba(207, 207, 207, 0.05);
+        color: #CFCFCF;
+        overflow: hidden;
+    }
+
+        .silver-hud-panel::before, .silver-hud-panel::after {
+            content: "";
+            position: absolute;
+            width: 40px;
+            height: 40px;
+            border: 2px solid var(--accent);
+            pointer-events: none;
+            z-index: 10;
+        }
+
+        .silver-hud-panel::before {
+            top: 15px;
+            left: 15px;
+            border-right: 0;
+            border-bottom: 0;
+        }
+
+        .silver-hud-panel::after {
+            bottom: 15px;
+            right: 15px;
+            border-left: 0;
+            border-top: 0;
+        }
+
+    /* --- HEADER PHONG CÁCH THANH TRẠNG THÁI GAME --- */
+    .game-hud-header {
+        position: relative;
+        background: linear-gradient(90deg, rgba(201,161,91,0.15) 0%, rgba(0,0,0,0) 100%);
+        border-left: 5px solid var(--accent);
+        padding: 20px 30px;
+        margin-bottom: 30px;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+        overflow: hidden;
+    }
+
+        .game-hud-header::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.05), transparent);
+            animation: hud-shine 8s infinite;
+        }
+
+    @@keyframes hud-shine {
+        to {
+            left: 100%;
+        }
+    }
+
+    .game-title-glow {
+        font-family: 'Cinzel', serif;
+        color: var(--accent);
+        text-transform: uppercase;
+        letter-spacing: 4px;
+        font-weight: 700;
+        margin: 0;
+        text-shadow: 0 0 15px rgba(201,161,91,0.5);
+    }
+
+    /* --- KHU VỰC BẢNG HYBRID (GIỮ NGUYÊN PASTEL VÀ ĐẦU ĐEN) --- */
+    .silver-table-wrap {
+        /* Nền Gradient Xanh Pastel */
+        background: linear-gradient(180deg, #7393B3 0%, #D4E6F1 100%);
+        border: 1px solid var(--accent);
+        border-radius: 8px;
+        padding: 0;
+        box-shadow: inset 0 0 15px rgba(0,0,0,0.4);
+        overflow: hidden;
+    }
+
+    /* Tiêu đề bảng */
+    .g-table thead th {
+        background: #2d2f35 !important;
+        color: var(--accent) !important;
+        text-transform: uppercase;
+        font-weight: 700;
+        font-size: 0.85rem;
+        letter-spacing: 1px;
+        border-bottom: 2px solid var(--accent) !important;
+        border-right: 1px solid #4a4d55 !important;
+        padding: 15px;
+    }
+
+        .g-table thead th:last-child {
+            border-right: none !important;
+        }
+
+    /* Dòng dữ liệu */
+    .g-table tbody tr td {
+        background-color: transparent !important;
+        color: #1f2d3d !important;
+        border-bottom: 1px solid rgba(31, 45, 61, 0.3) !important;
+        border-right: 1px solid rgba(31, 45, 61, 0.15) !important;
+        padding: 12px;
+        font-weight: 500;
+    }
+
+        .g-table tbody tr td:last-child {
+            border-right: none !important;
+        }
+
+    /* Hiệu ứng sọc ngựa vằn */
+    .g-table tbody tr:nth-child(even) td {
+        background-color: rgba(255, 255, 255, 0.25) !important;
+    }
+
+    .g-table tbody tr:hover td {
+        background-color: rgba(255, 255, 255, 0.5) !important;
+        color: #000 !important;
+    }
+
+    /* Đảm bảo các nút thao tác nổi bật */
+    .g-table tbody tr td .btn-outline-warning,
+    .g-table tbody tr td .btn-outline-info,
+    .g-table tbody tr td .btn-outline-success,
+    .g-table tbody tr td .btn-outline-light,
+    .g-table tbody tr td .btn-outline-secondary,
+    .g-table tbody tr td .btn-outline-danger {
+        background-color: rgba(30, 32, 36, 0.85) !important;
+        border-width: 1.5px;
+    }
+
+    .g-table tbody tr td .btn-outline-light {
+        color: #fff !important;
+        border-color: #fff !important;
+    }
+
+    /* Nút tạo User */
+    .btn-create-hud {
+        clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%);
+        padding: 12px 35px !important;
+        border: 1px solid var(--accent) !important;
+        background: linear-gradient(180deg, #c9a15b, #a67c3d) !important;
+        color: #000 !important;
+        font-weight: 700 !important;
+        transition: all 0.3s ease;
+    }
+
+        .btn-create-hud:hover {
+            filter: brightness(1.2);
+            transform: scale(1.05);
+        }
+</style>
+
+<main class="g-login-wrap" role="main" style="font-family: 'Be Vietnam Pro', sans-serif;">
+
+    <section class="silver-hud-panel">
+
+        <header class="game-hud-header d-flex justify-content-between align-items-center">
+            <div>
+                <h1 class="game-title-glow">@ViewData["Title"]</h1>
+                <div class="mt-2">
+                    <span class="badge bg-warning text-dark text-uppercase shadow-sm" style="font-size: 0.75rem; letter-spacing: 1px; border-radius: 3px; padding: 6px 12px; border: 1px solid var(--accent);">
+                        Thiết lập quyền hạn & hồ sơ nhân sự cơ khí
+                    </span>
+                </div>
+            </div>
+
+            <button id="btnCreate" type="button" class="btn btn-create-hud d-flex align-items-center shadow-lg">
+                <img src="~/images/add-user-gold.png" alt="Thêm" width="22" height="22" class="me-2" />
+                <span>TẠO USER</span>
+            </button>
+        </header>
+
+        <div id="toastBox"></div>
+
+        @Html.AntiForgeryToken()
+
+        <div class="table-responsive silver-table-wrap">
+            <table class="table align-middle mb-0 g-table">
+                <thead>
+                    <tr>
+                        <th>Email</th>
+                        <th>Role</th>
+                        <th>Họ tên</th>
+                        <th>Phòng ban</th>
+                        <th>Chức vụ</th>
+                        <th class="text-center">Trạng thái</th>
+                        <th class="text-center" style="width:300px;">Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody id="userTbody"></tbody>
+            </table>
+        </div>
+
+    </section>
+</main>
+
+<div class="modal fade" id="adminModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content silver-hud-panel p-0" style="background: linear-gradient(135deg, #1e2024 0%, #2a2d33 50%, #1e2024 100%) !important; border: 1px solid var(--accent);">
+            <div class="modal-header border-bottom border-secondary">
+                <h5 class="modal-title game-title-glow" id="adminModalTitle" style="font-size: 1.1rem; color: var(--accent) !important; text-shadow: 0 0 10px rgba(201,161,91,0.5);"></h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body text-light" id="adminModalBody"></div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/admin-users-1page.js" asp-append-version="true"></script>
+    <script src="~/js/gothic-admin-users.js" asp-append-version="true"></script>
+}

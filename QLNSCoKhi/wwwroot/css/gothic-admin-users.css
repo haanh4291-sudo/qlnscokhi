@@ -1,0 +1,161 @@
+:root {
+    --g-bg: #0f0f12;
+    --g-text: #eee7dc;
+    --g-muted: #bfb6a8;
+    --g-accent: #c9a15b;
+    --g-line: rgba(255, 255, 255, 0.08);
+}
+
+.g-user-shell {
+    background: radial-gradient(ellipse at top, rgba(255,255,255,.03), rgba(0,0,0,.55) 65%), var(--g-bg);
+    border: 1px solid var(--g-line);
+    border-radius: 14px;
+    padding: 1rem;
+    color: var(--g-text);
+    font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.g-user-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: .75rem;
+    margin-bottom: 1rem;
+}
+
+    .g-user-head h1 {
+        margin: 0;
+        font-family: "Cinzel", serif;
+        color: #f5efe6;
+    }
+
+    .g-user-head p {
+        margin: .25rem 0 0;
+        color: var(--g-accent);
+    }
+
+.g-table-wrap {
+    overflow-x: auto;
+}
+
+.g-table {
+    color: var(--g-text);
+    margin-bottom: 0;
+}
+
+    .g-table th,
+    .g-table td {
+        border-color: var(--g-line);
+    }
+
+.g-btn {
+    display: inline-block;
+    border: 1px solid rgba(201,161,91,.35);
+    border-radius: 8px;
+    padding: .5rem .8rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: .15s ease;
+}
+
+.g-btn-primary {
+    color: #fff;
+    background: linear-gradient(180deg, rgba(201,161,91,.35), rgba(201,161,91,.12));
+}
+
+.g-btn-outline {
+    color: var(--g-text);
+    background: rgba(255,255,255,.02);
+    border-color: var(--g-line);
+}
+
+.g-btn-danger {
+    color: #ffe2e2;
+    background: linear-gradient(180deg, rgba(220,53,69,.45), rgba(220,53,69,.18));
+    border-color: rgba(220,53,69,.55);
+}
+
+.g-btn:hover {
+    transform: translateY(-2px);
+    color: #fff;
+}
+
+.g-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+    align-items: center;
+}
+
+#adminModal .modal-content.g-login-modal {
+    background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(0,0,0,.18)), var(--g-bg);
+    border: 1px solid var(--g-line);
+    color: var(--g-text);
+    font-family: "Cormorant Garamond", Georgia, serif;
+    box-shadow: 0 12px 32px rgba(0,0,0,.5);
+}
+
+    #adminModal .modal-content.g-login-modal .modal-header {
+        border-bottom: 1px solid var(--g-line);
+    }
+
+    #adminModal .modal-content.g-login-modal .modal-title {
+        font-family: "Cinzel", serif;
+        color: #f5efe6;
+    }
+
+    #adminModal .modal-content.g-login-modal .btn-close {
+        filter: invert(1) grayscale(1);
+    }
+
+#adminModal .g-field {
+    margin-bottom: 1rem;
+}
+
+    #adminModal .g-field label {
+        display: block;
+        margin-bottom: .35rem;
+        color: var(--g-muted);
+    }
+
+    #adminModal .g-field .form-control,
+    #adminModal .g-field .form-select {
+        background: rgba(0,0,0,.35);
+        border: 1px solid var(--g-line);
+        color: var(--g-text);
+    }
+
+        #adminModal .g-field .form-control:focus,
+        #adminModal .g-field .form-select:focus {
+            border-color: rgba(201,161,91,.45);
+            box-shadow: 0 0 0 .2rem rgba(201,161,91,.15);
+            background: rgba(0,0,0,.45);
+            color: #fff;
+        }
+
+#adminModal .g-check {
+    margin-bottom: 1rem;
+    color: var(--g-muted);
+}
+
+#adminModal .g-modal-actions {
+    margin-top: 1rem;
+    display: grid;
+    gap: .5rem;
+}
+
+    #adminModal .g-modal-actions .g-btn {
+        width: 100%;
+    }
+
+#adminModal .g-links {
+    margin-top: .75rem;
+    display: grid;
+    gap: .35rem;
+}
+
+    #adminModal .g-links a {
+        color: var(--g-accent);
+        text-decoration: none;
+    }
